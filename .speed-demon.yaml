@@ -1,0 +1,4 @@
+ai_agent: [silence]
+windshield:
+  text: "SLOW IS FAST"
+  font: stencil
